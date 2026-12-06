@@ -13,7 +13,6 @@ Tenho interesse em arquitetura de software, qualidade de código, desempenho, es
 * 🌍 **Localização:** Aracaju, Sergipe, Brasil
 * 💼 **Portfólio:** [joaovictorfagundes.netlify.app](https://joaovictorfagundes.netlify.app/)
 * ✉️ **Contato:** [jvfagundes329@gmail.com](mailto:jvfagundes329@gmail.com)
-* 📞 **Telefone:** [(79) 9653-9225](tel:+557996539225)
 * 🧠 **Foco atual:** React.js, TypeScript, Node.js, Java e Spring Boot
 * 🤝 **Colaboração:** Aberto a projetos interessantes e desafiadores
 
