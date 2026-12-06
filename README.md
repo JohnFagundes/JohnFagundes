@@ -1,17 +1,20 @@
 # Olá! 👋 Me chamo João Victor Fagundes
 
-### Desenvolvedor Full Stack | Front-end com React e TypeScript
+### Desenvolvedor Full Stack | React.js, TypeScript e Node.js
 
-Sou desenvolvedor de software de Aracaju-SE, com experiência no desenvolvimento de aplicações web, interfaces modernas, APIs REST e sistemas de gerenciamento. Atualmente, trabalho na evolução de uma plataforma SaaS, atuando principalmente na arquitetura e no desenvolvimento Front-end com React.js e TypeScript, além de realizar ajustes no Back-end com Node.js.
+Sou desenvolvedor de software de Aracaju-SE, com mais de 4 anos de experiência em aplicações web e mobile. Atuo com interfaces em React.js, APIs REST em Node.js, Java, Spring Boot e .NET, e também com administração de infraestrutura.
 
-Minha jornada na programação começou em 2020. Em 2022, iniciei a graduação em Sistemas de Informação pela Descomplica Faculdade Digital e, em 2023, concluí minha formação intensiva em Desenvolvimento de Software Full Stack pela Cubos Academy.
+Na CifraAds, evoluo uma plataforma SaaS de gestão de afiliados e campanhas: dashboards analíticos e financeiros, painéis administrativos e integração entre front-end e back-end. Também desenvolvo APIs em Java e Spring Boot e um aplicativo mobile em Flutter.
 
-Tenho interesse em arquitetura de software, qualidade de código, performance, experiência do usuário e desenvolvimento de soluções que atendam a necessidades reais de negócio. Também possuo experiência com bancos de dados, integrações de APIs, serviços em nuvem e infraestrutura de servidores.
+Minha formação em Sistemas de Informação pela Descomplica Faculdade Digital vai de 2022 a 2026. Em 2023, concluí a formação intensiva em Desenvolvimento de Software Full Stack pela Cubos Academy (1.187 horas).
+
+Tenho interesse em arquitetura de software, qualidade de código, desempenho, escalabilidade, experiência do usuário e em soluções alinhadas às necessidades do negócio.
 
 * 🌍 **Localização:** Aracaju, Sergipe, Brasil
 * 💼 **Portfólio:** [joaovictorfagundes.netlify.app](https://joaovictorfagundes.netlify.app/)
 * ✉️ **Contato:** [jvfagundes329@gmail.com](mailto:jvfagundes329@gmail.com)
-* 🧠 **Foco atual:** React.js, TypeScript, Node.js e desenvolvimento de aplicações web
+* 📞 **Telefone:** [(79) 9653-9225](tel:+557996539225)
+* 🧠 **Foco atual:** React.js, TypeScript, Node.js, Java e Spring Boot
 * 🤝 **Colaboração:** Aberto a projetos interessantes e desafiadores
 
 ---
@@ -34,29 +37,40 @@ Tenho interesse em arquitetura de software, qualidade de código, performance, e
 
 <p align="left">
   <a href="https://nodejs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="Node.js" /></a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" /></a>
+  <a href="https://www.java.com/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/openjdk/437291" width="36" height="36" alt="Java" /></a>
+  <a href="https://spring.io/projects/spring-boot" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/springboot/6DB33F" width="36" height="36" alt="Spring Boot" /></a>
+  <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/dotnet/512BD4" width="36" height="36" alt=".NET" /></a>
+  <a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/postgresql/4169E1" width="36" height="36" alt="PostgreSQL" /></a>
+  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/mongodb/47A248" width="36" height="36" alt="MongoDB" /></a>
 </p>
 
-**Tecnologias:** Node.js, Express, APIs REST, C#, SQL, MySQL, MongoDB, Mongoose e bancos de dados relacionais e não relacionais.
+**Tecnologias:** Node.js, Express.js, Java, Spring Boot, C# / .NET, APIs REST, SQL, PostgreSQL, MongoDB e bancos relacionais e não relacionais.
 
-#### Infraestrutura e ferramentas
+#### Infraestrutura, mobile e ferramentas
+
+<p align="left">
+  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" /></a>
+  <a href="https://flutter.dev/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/flutter/02569B" width="36" height="36" alt="Flutter" /></a>
+  <a href="https://aws.amazon.com/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/amazonaws/232F3E" width="36" height="36" alt="AWS" /></a>
+  <a href="https://supabase.com/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/supabase/3FCF8E" width="36" height="36" alt="Supabase" /></a>
+</p>
 
 * **Cloud e armazenamento:** AWS e Supabase
-* **Aplicações:** React, Flutter e desenvolvimento de sistemas web e mobile
-* **Ferramentas e práticas:** Git, GitHub, branches, Pull Requests, Scrum, deploy e manutenção de servidores e redes locais
+* **Mobile:** Flutter
+* **Ferramentas e práticas:** Git, GitHub, branches, Pull Requests, Scrum, deploy e administração de servidores e redes locais
 
 ---
 
 ### 💼 Experiência profissional
 
-* **CifraAds — Desenvolvedor Front-end (React.js | Node.js)**
-  Desenvolvimento e evolução da interface de uma plataforma SaaS para gestão de afiliados e campanhas, com dashboards financeiros e analíticos, painéis administrativos e integração com APIs. Atuação na arquitetura Front-end, organização do fluxo de desenvolvimento e ajustes pontuais no Back-end.
+* **CifraAds — Desenvolvedor Full Stack (React.js | Node.js | Java | Flutter)**
+  Out/2022 – Dez/2026. Arquitetura, manutenção e evolução do front-end de uma plataforma SaaS de gestão de afiliados e campanhas. Dashboards analíticos e financeiros e painéis administrativos com React.js, TypeScript e Tailwind CSS. Zustand, autenticação JWT, React Router, Axios, React Hook Form, Zod e visualizações com Recharts. APIs de gestão de agências com Java e Spring Boot, e aplicativo mobile em Flutter.
 
 * **Marcos Contabilidade — Desenvolvedor Full Stack**
-  Desenvolvimento e manutenção de sistemas internos utilizando C#, Node.js, React, Flutter e SQL, além de suporte à infraestrutura de servidores e à rede local da empresa.
+  Jan/2025 – Set/2026. Sistemas internos web e mobile com C#, Node.js, React, Flutter, SQL e Java com Spring Boot. Administração de servidores e da rede local que hospeda esses sistemas, em sua maioria Java e PHP. Deploy, manutenção e suporte técnico no ambiente interno.
 
-* **Vigor Imobiliária — Desenvolvedor Back-end Freelancer**
-  Desenvolvimento de API com Node.js, Express e MongoDB, implementação de upload de arquivos, integração com o Front-end e migração do armazenamento de imagens para Supabase visando reduzir custos operacionais.
+* **Vigor Imobiliária — Desenvolvedor Full Stack**
+  Jan/2022 – Out/2022. API da aplicação em Node.js e, depois, em Java, com front-end em React.js. Upload de imagens na AWS e migração para o Supabase para reduzir o custo operacional. Deploy, versionamento com Git e alinhamento direto de requisitos com o cliente.
 
 ---
 
@@ -67,7 +81,7 @@ Tenho interesse em arquitetura de software, qualidade de código, performance, e
 
 * **Desenvolvimento de Software Full Stack** — Cubos Academy
   Jan/2023 – Out/2023 | 1.187 horas
-  Formação intensiva em desenvolvimento Front-end e Back-end, bancos de dados, APIs, Git e metodologias ágeis.
+  Formação intensiva em front-end e back-end, bancos de dados, APIs, Git e metodologias ágeis.
 
 ### 🌐 Idiomas
 
@@ -82,7 +96,7 @@ Tenho interesse em arquitetura de software, qualidade de código, performance, e
   <a href="https://github.com/JohnFagundes" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" width="32" height="32" alt="GitHub" />
   </a>
-  <a href="https://www.linkedin.com/in/jo%C3%A3o-victor-fagundes-8252b5252/" target="_blank" rel="noreferrer">
+  <a href="https://www.linkedin.com/in/joaovictorfagundes" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="LinkedIn" />
   </a>
   <a href="https://joaovictorfagundes.netlify.app/" target="_blank" rel="noreferrer">
